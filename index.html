@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Bem-vinda, Victoria · Temakeria Universitária</title>
+<title>Painel da Victoria · Temakeria Universitária</title>
 <style>
 @font-face{font-family:"TMK";src:url("Montserrat-VF.ttf") format("truetype");font-weight:100 900;font-display:swap}
 :root{--lar:#EA8C3F;--queim:#BB3E12;--graf:#1A1A1A;--card:#212121;--card2:#282828;--linha:#353535;--txt:#F2F2F2;--sub:#A9A9AD;--ok:#4CC38A}
@@ -69,85 +69,299 @@ td{padding:10px 12px;border-bottom:1px solid var(--linha);vertical-align:top}
 .t-ag{background:#2c4a3a;color:#9ef0c4}.t-ap{background:#3a3a22;color:#f0e39e}.t-al{background:#4a2c2c;color:#ffb3a8}
 .ver{display:inline-block;font-size:12px;font-weight:800;text-decoration:none;margin:4px 8px 0 0}
 footer{padding:36px 0 60px;color:var(--sub);font-size:13px}
+.topo{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin:0 0 20px;font-size:13px;color:var(--sub)}
+.btn{font:800 13px "TMK",Arial,sans-serif;border:0;background:var(--lar);color:var(--graf);border-radius:999px;padding:9px 18px;cursor:pointer}
+.btn:disabled{opacity:.5;cursor:default}
+.linha{display:grid;grid-template-columns:56px 62px 1fr auto;gap:12px;align-items:start;padding:10px 0;border-top:1px solid var(--linha)}
+.linha:first-of-type{border-top:0}
+.linha .hr{font-weight:900;color:#fff}.linha small{display:block;color:var(--sub);font-size:13px;margin-top:2px;overflow-wrap:anywhere}
+.linha>div{min-width:0}
+.t-feed{background:#4a3018;color:#ffc48f}.t-story{background:#27384d;color:#a9d0ff}
+.diaag{background:var(--card);border:1px solid var(--linha);border-radius:14px;padding:14px 18px;margin-bottom:12px}
+.diaag.vazio{border-style:dashed;border-color:var(--lar)}
+.diaag h4{margin:0 0 4px;font-size:15px;font-weight:900;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.aviso{display:inline-block;font-size:11px;font-weight:800;border-radius:6px;padding:2px 8px;background:#4a2c2c;color:#ffb3a8}
+.cur2 button{font:800 12px "TMK",Arial,sans-serif;border:1px solid var(--linha);background:transparent;color:var(--sub);border-radius:999px;padding:5px 10px;cursor:pointer;margin:0 0 4px 4px}
+.cur2 button.on.sim{background:var(--ok);border-color:var(--ok);color:var(--graf)}
+.cur2 button.on.nao{background:#ff8a7a;border-color:#ff8a7a;color:var(--graf)}
+.check li{font:inherit}.check li:focus-visible,.btn:focus-visible,.cur2 button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.rolar{overflow-x:auto}
+section{scroll-margin-top:48px}
+@media(max-width:620px){.linha{grid-template-columns:48px 58px 1fr}.linha .cur2{grid-column:3}.cur2 button{margin:0 4px 4px 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 
-<header class="seig">
-<div class="wrap">
-<div class="kick">Temakeria Universitária · OLV Sushi · dezembro de 2026</div>
-<h1>Bem-vinda, <em>Victoria</em></h1>
-<p class="lead">Esta página é sua. Aqui estão a marca, os números, o que já está rodando, o que precisamos de você agora e o passo a passo da primeira semana. Pode voltar aqui sempre que precisar, e qualquer dúvida é só chamar a Manu.</p>
-<span class="pill">Foco agora: janeiro e fevereiro com calma, e dezembro com cuidado</span>
-</div>
-</header>
+<header class="seig"><div class="wrap">
+<div class="kick">Temakeria Universitária · painel de trabalho</div>
+<h1>Painel da <em>Victoria</em></h1>
+<p class="lead">O que está agendado, o que falta criar e por onde começar. A agenda e os números se atualizam todo dia, às 9h e às 19h. Qualquer dúvida, chama a Manu: a integração é com ela.</p>
+<span class="pill">Foco agora: conta viva, fim de dezembro completo e janeiro planejado</span>
+</div></header>
 
-<nav><div class="wrap">
-<a href="#missao">Missão</a><a href="#foco">Dezembro com cuidado</a><a href="#pesquisa">Sua pesquisa</a><a href="#semana">1ª semana</a><a href="#marca">A marca</a><a href="#numeros">Números</a><a href="#dezembro">Dezembro</a><a href="#fila">Agendado e em aprovação</a><a href="#viral">Estratégia viral</a><a href="#janeiro">Janeiro</a><a href="#social">Social</a><a href="#sushi">OLV Sushi</a><a href="#time">Como trabalhamos</a><a href="#drive">Drive</a><a href="#links">Links</a><a href="#acessos">Acessos</a>
+<nav aria-label="Seções"><div class="wrap">
+<a href="#hoje">Hoje</a><a href="#semana">Primeiros dias</a><a href="#dezembro">Dezembro</a><a href="#social">Conta viva</a><a href="#demandas">Demandas</a><a href="#janeiro">Janeiro</a><a href="#marca">A marca</a><a href="#numeros">Números</a><a href="#viral">Estratégia</a><a href="#pesquisa">Sua pesquisa</a><a href="#sushi">OLV Sushi</a><a href="#time">Como trabalhamos</a><a href="#drive">Drive</a><a href="#links">Links</a><a href="#acessos">Acessos</a>
 </div></nav>
 
-<section id="missao"><div class="wrap">
+<section id="hoje"><div class="wrap">
 <div class="num">01</div>
-<h2>O que precisamos de <em>você</em> agora</h2>
-<p class="sub">Dezembro já está desenhado e quase todo agendado. A sua energia principal vai pra frente: planejar janeiro e fevereiro com calma, pra dar uma virada de chave no começo de 2027. Em paralelo, você acompanha dezembro de perto.</p>
-<div class="g3">
-<div class="card destaque"><h3>1 · Janeiro e fevereiro</h3><p>Olhar janeiro com calma e planejar o calendário com o seu olhar. Já existe uma primeira versão ("Verão com temaki") pra você partir dela. A meta é janeiro aprovado até 23/12, e depois fevereiro e março.</p></div>
-<div class="card"><h3>2 · Conta viva</h3><p>Como dezembro vai estar agendado, o seu dia a dia nas redes é cuidar da conversa: comentários, directs, respostas de story, reposts e engajamento. Na dúvida, pergunte pra Manu.</p></div>
-<div class="card"><h3>3 · Dezembro com cuidado</h3><p>O Emeric fecha e agenda dezembro até sexta, 18/12, e te passa o bastão. Enquanto isso, você acompanha o que está sendo feito, vê o que está dando certo e o que não está, e sugere ajustes no que já está programado. Mais detalhes logo abaixo.</p></div>
+<h2>O que importa <em>hoje</em></h2>
+<div class="topo"><button class="btn" id="atualizar" type="button">Atualizar agora</button><span id="quando" role="status">Carregando a agenda</span></div>
+<div class="g2">
+<div class="card destaque"><h3 id="foco-t">Foco do dia</h3><ul id="foco-l"></ul></div>
+<div class="card"><h3>Próximos posts</h3><div id="prox"></div></div>
 </div>
+<h3 style="margin-top:28px">A conta nos últimos 30 dias</h3>
+<div class="g4" id="nums"></div>
+<p style="font-size:13px;color:var(--sub);margin-top:10px">Números do Instagram, somando conteúdo orgânico e anúncios.</p>
 </div></section>
 
-<section id="foco"><div class="wrap">
-<div class="num">01b · em paralelo a janeiro</div>
-<h2>Dezembro com <em>cuidado</em></h2>
-<p class="sub">Junto com o planejamento de janeiro, a ideia é você ter uma leitura de dezembro: acompanhar a conta com social ativo, ver o que está funcionando e o que não está, e ajudar a gente a ir modulando o que já está programado e tem chance de não dar tão certo. Sem pressa e sem refazer o mês: pequenos ajustes, testes e muito cuidado com a conversa. De quebra, você já vai conhecendo o público.</p>
+<section id="semana"><div class="wrap">
+<div class="num">02</div>
+<h2>Seus primeiros <em>dias</em></h2>
+<p class="sub">Começamos de forma manual, sem agente. A Manu te apresenta a operação, a rotina e o que já foi feito. A partir daí, a ideia é você trazer o seu olhar pra evoluir a conta.</p>
+<div class="tl">
+<div class="dia"><b>Qui 17/12</b><div>Conhecer este painel, olhar a agenda de dezembro peça por peça e anotar as dúvidas pra nossa call.</div></div>
+<div class="dia"><b>Sex 18/12</b><div>Call com a Manu. Depois do ok dela, entrar na conta: responder comentários e directs, acompanhar os posts do dia e trazer uma ideia de conteúdo pro Ticket de Natal.</div></div>
+<div class="dia"><b>Seg 21 a qua 23/12</b><div>Completar os dias vazios até 01/01, montar os stories que faltam e fechar o calendário de janeiro com a Manu até quarta.</div></div>
+<div class="dia"><b>24/12 a 03/01</b><div>Recesso, com a conta toda agendada. A Manu combina com você como fica o acompanhamento dos comentários nesses dias.</div></div>
+</div>
+<h3 style="margin-top:30px">Checklist</h3>
+<p class="sub" style="margin-bottom:14px">Clique pra marcar. A Manu vê o que você já fez.</p>
+<ul class="check" id="chk">
+<li data-k="painel">Ler este painel e anotar as dúvidas</li>
+<li data-k="manual">Ler o manual de social da Temakeria</li>
+<li data-k="curadoria">Marcar na agenda o que tem potencial e o que não tem</li>
+<li data-k="call">Fazer a call de integração com a Manu</li>
+<li data-k="conta">Responder comentários e directs às 11h e às 18h</li>
+<li data-k="ticket">Trazer uma ideia de conteúdo pro Ticket de Natal</li>
+<li data-k="vazios">Propor conteúdo pros dias 22, 28, 29, 31/12 e 01/01</li>
+<li data-k="stories">Montar os stories que faltam até 01/01</li>
+<li data-k="janeiro">Fechar o calendário de janeiro com a Manu</li>
+<li data-k="fevereiro">Rascunhar fevereiro, com a Calourada</li>
+</ul>
+</div></section>
+
+<section id="dezembro"><div class="wrap">
+<div class="num">03</div>
+<h2>Dezembro, dia a <em>dia</em></h2>
+<p class="sub">Tudo que está agendado até 01/01, direto da ferramenta de agendamento. Borda tracejada é dia sem post de feed. Em cada peça, marque se tem potencial: alguém mandaria pra um amigo, comentaria ou salvaria? O que você marcar "Não tem", traga pra Manu com uma sugestão.</p>
+<div id="resumo" class="topo"></div>
+<div id="agenda"></div>
+
+<h3 style="margin-top:34px">O que falta criar</h3>
+<p class="sub">São sugestões de partida. Pode trocar pelo que você achar melhor e combinar com a Manu.</p>
+<div class="rolar"><table>
+<tr><th>Quando</th><th>O que falta</th><th>Por onde começar</th></tr>
+<tr><td>A partir de 18/12</td><td><b>Ticket de Natal</b> · feed e stories</td><td>Alguém abrindo o pedido e encontrando o presente. Mostrar o ticket na mão, bem de perto.</td></tr>
+<tr><td>Ter 22/12</td><td>Feed e stories</td><td>O Reels do amigo secreto, quando os takes novos ficarem prontos.</td></tr>
+<tr><td>Qui 24/12</td><td>Stories</td><td>Aviso de que as lojas estão fechadas e que voltam no dia 25.</td></tr>
+<tr><td>Sex 25/12</td><td>Stories</td><td>Horário de cada loja e o presente do dia, com FELIZNATAL.</td></tr>
+<tr><td>Sáb 26 e dom 27/12</td><td>Stories</td><td>Enquete e caixinha de pergunta, com produto bonito de perto.</td></tr>
+<tr><td>Seg 28/12</td><td>Feed e stories</td><td>Uma das trends da sua pesquisa, com imagens que já temos.</td></tr>
+<tr><td>Ter 29/12</td><td>Feed e stories</td><td>Um meme, ou um conteúdo antigo que foi muito bem, em versão nova.</td></tr>
+<tr><td>Qui 31/12</td><td>Feed e stories</td><td>Lojas fechadas, votos de ano novo e convite pro dia 01.</td></tr>
+<tr><td>Sex 01/01</td><td>Feed e stories</td><td><b>"Primeira refeição de 2027"</b>, pauta já aprovada. As lojas abrem às 11h45.</td></tr>
+</table></div>
+
+<h3 style="margin-top:34px">Pra não errar</h3>
 <div class="g2">
-<div class="card"><h3>1 · Ler o que deu certo</h3><p>Rolar o perfil e o painel, achar os conteúdos que mais tiveram comentário, envio e salvamento, e entender por quê. O que deu certo a gente replica em outro formato e com outro gancho (um Reels que bombou vira carrossel, story com enquete, trend).</p></div>
-<div class="card"><h3>2 · Curadoria do programado</h3><p>Olhar com muito cuidado e estratégia tudo que está agendado, aprovado, em aprovação e em alteração (tabela abaixo). Pra cada peça: tem potencial de engajar, gerar comentário e compartilhamento? Se achar que alguma tem chance de não dar tão certo, traz pra Manu com uma sugestão de ajuste ou de troca, e a gente decide junto.</p></div>
-<div class="card"><h3>3 · Trend e meme</h3><p>Se surgir espaço, um ou outro conteúdo de trend e de meme ajuda a engajar o perfil. Começa pela sua própria pesquisa (seção seguinte): "As bb querem um japinha", "Você me dá / Eu te dou" e "Querido Papai Noel, para 2027". A Manu já pediu memes orgânicos, que conectem e gerem compartilhamento, sem foto de produto.</p></div>
-<div class="card"><h3>4 · Conta viva, com a Manu do lado</h3><p>Você fica no perfil engajando: respondendo comentário, dando suporte nas DMs, repostando quem marca. Quando aparecer algo que você não sabe responder, manda pra Manu que ela te ajuda na resposta.</p></div>
+<div class="card"><h3>Ticket de Natal</h3><ul>
+<li>500 tickets impressos vão nos pedidos de SG e Araruama, até acabarem.</li>
+<li>Presente: 1 porção de Hot Rolls Tradicionais no próximo pedido acima de R$ 75, com o cupom PRESENTENATAL.</li>
+<li>Vale até 15/01/2027. Em 25/12, quem pedir com o cupom FELIZNATAL também leva o ticket.</li>
+<li>Na comunicação é sempre presente, nunca desconto.</li>
+</ul></div>
+<div class="card"><h3>Funcionamento nas festas</h3>
+<div class="rolar"><table>
+<tr><th>Unidade</th><th>24/12</th><th>25/12</th><th>31/12</th><th>01/01</th></tr>
+<tr><td>Araruama</td><td>Fechado</td><td>A partir das 18h</td><td>Fechado</td><td>Normal</td></tr>
+<tr><td>São Gonçalo</td><td>Fechado</td><td>Normal</td><td>Fechado</td><td>Normal</td></tr>
+</table></div>
+<p style="font-size:13px">Normal = 11h45 às 23h. Toda peça que fala de horário usa esta tabela.</p>
+</div>
+</div>
+</div>
+<div class="card" style="margin-top:16px"><h3>Da ideia ao post</h3><ul>
+<li><b>1.</b> Você manda a ideia pra Manu antes de produzir.</li>
+<li><b>2.</b> Produz no CapCut ou no Canva e sobe na pasta de dezembro do Drive, com "FINAL" no nome da versão certa.</li>
+<li><b>3.</b> A Manu responde sim ou pede ajuste.</li>
+<li><b>4.</b> Com o sim, o post é agendado à mão no Postiz. Aprovar não agenda sozinho.</li>
+<li><b>5.</b> Nunca dois posts de feed no mesmo horário.</li>
+</ul></div>
+</div></section>
+
+<section id="social"><div class="wrap">
+<div class="num">04</div>
+<h2>A conta <em>viva</em> todo dia</h2>
+<p class="sub">O problema não é flopar. É deixar o post parado, sem conversa.</p>
+<div class="g2">
+<div class="card"><h3>Rotina</h3><ul>
+<li><b>11h e 18h:</b> comentários, directs, solicitações e respostas de story.</li>
+<li><b>Na hora do post:</b> responder as primeiras pessoas e levar pro story.</li>
+<li><b>30 min depois:</b> se não andou, engaje, responda antigos sem resposta e puxe conversa.</li>
+<li><b>Repost:</b> quem marca a Temakeria entra no story no mesmo dia (em 24h some).</li>
+<li><b>30 min por dia</b> de trends no TikTok, Instagram e X.</li>
+</ul></div>
+<div class="card"><h3>Como responder</h3><ul>
+<li><b>Elogio:</b> agradeça pelo nome e devolva uma pergunta.</li>
+<li><b>Dúvida:</b> responda curto em público e complete na DM.</li>
+<li><b>Qual loja?</b> Pergunte se está mais perto de SG ou de Araruama e mande o WhatsApp certo. No direct, digitar "oi" puxa a mensagem pronta.</li>
+<li><b>Reclamação:</b> acolha, peça desculpa, leve pra DM e pro WhatsApp da loja. Não apague.</li>
+<li><b>Ofensa ou spam:</b> oculte e avise a Manu.</li>
+<li><b>Nunca</b> prometer reembolso, cupom ou troca sem a loja ou a Manu.</li>
+</ul></div>
 </div>
 
 <h3 style="margin-top:28px">Stories com cuidado e sentido</h3>
 <p class="sub">Se quiser testar, stories pensados pro público engajar e pra gente conhecer quem está do outro lado. Uma sugestão, pra você ajustar como achar melhor:</p>
-<table>
+<div class="rolar"><table>
 <tr><th>Quando</th><th>Mecânica</th><th>Ideia</th><th>O que a gente aprende</th></tr>
 <tr><td>Ter e qua</td><td>Caixinha de pergunta</td><td>"Qual temaki você pediria até no Natal?" · "Me conta: o que não pode faltar no seu pedido?"</td><td>Sabores e combinações favoritos, linguagem do público</td></tr>
 <tr><td>Qua e qui</td><td>Enquete</td><td>"Ceia tradicional ou ceia de japa?" · "Hot ou cru?" · "SG ou Araruama?"</td><td>Preferência por produto e por unidade</td></tr>
 <tr><td>Qui e sex</td><td>Quiz de fim de ano</td><td>"Quanto você sabe da Temakeria?" · "Qual foi o lançamento de 2026?" · "Que dia a gente fecha no fim de ano?" (24 e 31/12)</td><td>Quem conhece a marca, e ainda reforça horário</td></tr>
 <tr><td>Sex (fechamento)</td><td>Cupom no final</td><td>Quem participou da semana ganha o cupom no último story. Qual cupom e regra, a Manu define com você.</td><td>Quanto engajamento vira pedido</td></tr>
-</table>
+</table></div>
 <p style="font-size:13px;color:var(--sub);margin-top:10px">Respostas das caixinhas viram conteúdo: repost com resposta, e as melhores podem virar Reels ou carrossel na semana seguinte.</p>
+</div></section>
+<section id="demandas"><div class="wrap">
+<div class="num">05</div>
+<h2>Demandas da <em>Temakeria</em></h2>
+<p class="sub">O que está aberto na marca e pede a sua atenção. O status se atualiza sozinho ao longo do dia.</p>
+<div id="dem"></div>
+</div></section>
 
-<h3 style="margin-top:28px">Curadoria: o programado, peça por peça</h3>
-<p class="sub">Status de 14/12 à noite, depois da rodada de aprovação da Manu, cruzado com o Postiz. Clique em "Tem potencial" ou "Não tem" em cada peça (fica salvo neste navegador) e leve as suas sugestões pra Manu. Critério: alguém mandaria isso pra um amigo? Geraria comentário? Salvaria? Os links abrem a versão mais recente no Drive (nos carrosséis, a capa; as outras lâminas estão na mesma pasta).</p>
-<table class="cur" id="cur">
-<tr><th>Peça</th><th>Status</th><th>Nota</th><th>Seu olhar</th></tr>
-<tr data-k="monte-ceia"><td><b>Monte sua ceia</b> · carrossel<br><a class="ver" href="https://drive.google.com/file/d/1lR3ETDPDPr25Olbyfc7qKMQU4QtmK_4C/view" target="_blank" rel="noopener">▶ ver capa</a></td><td><span class="tag t-ag">Agendado</span> ter 15/12 18h</td><td>Pede comentário com a ordem e salvamento.</td><td class="acao"></td></tr>
-<tr data-k="ep1"><td><b>Como nasce um Mini SushiTone, ep. 1</b> · Reels<br><a class="ver" href="https://drive.google.com/file/d/1G7zaQ8EuSPPVJVSdtP5a9BFhwXltInEp/view" target="_blank" rel="noopener">▶ gancho B</a> <a class="ver" href="https://drive.google.com/file/d/1RjOFrBisXlmbeXgQXQCcr7E99pKtt4Lq/view" target="_blank" rel="noopener">▶ gancho A</a> <a class="ver" href="https://drive.google.com/file/d/16nFF4iZE_D-XsJHEk2-nPjwAdZ0pf7_J/view" target="_blank" rel="noopener">▶ orgânico</a></td><td><span class="tag t-ag">Agendado</span> sex 18/12 19h</td><td>Gancho B agendado. Gancho A e versão orgânica aprovados, sem data.</td><td class="acao"></td></tr>
-<tr data-k="0a100"><td><b>Temaki de 0 a 100, domingos</b> · Reels<br><a class="ver" href="https://drive.google.com/file/d/1wdNHlsctwDBbn1jsnjRT5JsEvbYfPBmP/view" target="_blank" rel="noopener">▶ gancho A</a> <a class="ver" href="https://drive.google.com/file/d/1DpPehNu-NwPzDZ532UvcOuJmq6Kpfa5m/view" target="_blank" rel="noopener">▶ gancho B</a></td><td><span class="tag t-ag">Agendado</span> dom 20/12 10h30</td><td>Ganchos A e B estão os dois no mesmo horário: confirmar com o Emeric se é teste A/B ou duplicado.</td><td class="acao"></td></tr>
-<tr data-k="folga"><td><b>Peça o seu Natal antes da folga</b> · Reels<br><a class="ver" href="https://drive.google.com/file/d/19o5KznaALohXKgm-nKhdpQd7zAiaOPlR/view" target="_blank" rel="noopener">▶ ver</a></td><td><span class="tag t-ag">Agendado</span> seg 21/12 19h</td><td>Aviso do 24/12 com CTA de envio.</td><td class="acao"></td></tr>
-<tr data-k="guia"><td><b>Guia da ceia</b> · carrossel<br><a class="ver" href="https://drive.google.com/file/d/185zZJTcSL28sj1XF9RLSGHnGQ1dzxc8j/view" target="_blank" rel="noopener">▶ ver capa</a></td><td><span class="tag t-ap">Aprovado</span> falta agendar</td><td>Peça de salvar.</td><td class="acao"></td></tr>
-<tr data-k="divide"><td><b>Manda pra quem divide a ceia</b> · Reels<br><a class="ver" href="https://drive.google.com/file/d/1AKCkpY6PlbPmsBM3ugbKu7qIw3ed7nbv/view" target="_blank" rel="noopener">▶ ver</a></td><td><span class="tag t-ap">Aprovado</span> falta agendar</td><td>Marcação com motivo.</td><td class="acao"></td></tr>
-<tr data-k="mordida"><td><b>Primeira mordida Mini SushiTone</b> · Reels A e B<br><a class="ver" href="https://drive.google.com/file/d/1VC6Y5U7CgQkpD16WxE5r6cWX-AqAQW8D/view" target="_blank" rel="noopener">▶ gancho A</a> <a class="ver" href="https://drive.google.com/file/d/1qUEKuLemWpUGo12_GofXAicJySgOmAoE/view" target="_blank" rel="noopener">▶ gancho B</a></td><td><span class="tag t-ap">Aprovado</span> falta agendar</td><td>Gente real e close sensorial.</td><td class="acao"></td></tr>
-<tr data-k="ferias"><td><b>Férias começam no almoço</b> · Reels<br><a class="ver" href="https://drive.google.com/file/d/1SeC-CdXx0MOqKwnAKDknOXeBRYoqFUDe/view" target="_blank" rel="noopener">▶ ver</a></td><td><span class="tag t-ap">Aprovado</span> falta agendar</td><td></td><td class="acao"></td></tr>
-<tr data-k="13"><td><b>Jantar de sexta com o 13º</b> · Reels<br><a class="ver" href="https://drive.google.com/file/d/1LFgXyynK1_Tu4SJeMezXDqJDqDpMfH2O/view" target="_blank" rel="noopener">▶ ver</a></td><td><span class="tag t-ap">Aprovado</span> com data certa</td><td>Tem que sair no dia da 2ª parcela do 13º (sexta 18/12).</td><td class="acao"></td></tr>
-<tr data-k="story-ano"><td><b>Funcionamento no Ano Novo</b> · story<br><a class="ver" href="https://drive.google.com/file/d/113Wayg_Xw1XwnaMGZpGNBIpRnSSaZ3U4/view" target="_blank" rel="noopener">▶ ver</a></td><td><span class="tag t-ap">Aprovado</span> falta agendar</td><td></td><td class="acao"></td></tr>
-<tr data-k="cores"><td><b>Amigo secreto das cores (laranja)</b> · Reels<br><a class="ver" href="https://drive.google.com/file/d/1YNqJEmWuj-SyIu8Hmp69EPjM5XvVagGw/view" target="_blank" rel="noopener">▶ ver</a></td><td><span class="tag t-al">Em alteração</span></td><td>Vídeo ótimo, só troca o CTA (ninguém sabe quem o tirou).</td><td class="acao"></td></tr>
-<tr data-k="amigo"><td><b>Amigo secreto</b> · Reels<br><a class="ver" href="https://drive.google.com/file/d/1-4XUEPEh_wk7iWtS6vHEsjsXC2qjIp-3/view" target="_blank" rel="noopener">▶ ver</a></td><td><span class="tag t-al">Em alteração</span></td><td>Gancho novo, mesma lógica do CTA acima.</td><td class="acao"></td></tr>
-<tr data-k="sabado"><td><b>Depois da ceia, sábado pede temaki</b> · Reels<br><a class="ver" href="https://drive.google.com/file/d/1yYs2jiQwylKBs8s8kiMGmUbTAGgkVc2J/view" target="_blank" rel="noopener">▶ ver</a></td><td><span class="tag t-al">Em alteração</span></td><td>Trocar os takes pra não repetir.</td><td class="acao"></td></tr>
-<tr data-k="mesa"><td><b>Mesa que não acaba</b> · Reels<br><a class="ver" href="https://drive.google.com/file/d/1svT-N_F7eXcHwEZ0H-n_ihJdqaJMW4Hn/view" target="_blank" rel="noopener">▶ ver</a></td><td><span class="tag t-al">Em alteração</span></td><td>Novo gancho: "eu: vou pedir só um", "só mais esse", "e esse também".</td><td class="acao"></td></tr>
-<tr data-k="memes"><td><b>Memes da véspera de Natal</b> · carrossel<br><a class="ver" href="https://drive.google.com/file/d/1Tnl-r_fL42FHoGKYhM4iXjMYm35UPXyG/view" target="_blank" rel="noopener">▶ ver capa</a></td><td><span class="tag t-al">Em alteração</span></td><td>Refazer com meme orgânico, sem foto de produto.</td><td class="acao"></td></tr>
-<tr data-k="retro"><td><b>Retrospectiva do ano</b> · carrossel<br><a class="ver" href="https://drive.google.com/file/d/1COtxdX_lCBSH7GPIGlKRCNnANwaR1_mM/view" target="_blank" rel="noopener">▶ ver capa</a></td><td><span class="tag t-al">Em alteração</span></td><td>A Manu ainda não curtiu. Candidata a sair ou mudar de ideia.</td><td class="acao"></td></tr>
-<tr data-k="fn-feed"><td><b>Cupom FELIZNATAL</b> · feed e Reels<br><a class="ver" href="https://drive.google.com/file/d/1w6NCrkAvlv3AF4IYrfup8XCnGnLv5PeU/view" target="_blank" rel="noopener">▶ ver</a></td><td><span class="tag t-al">Em alteração</span></td><td>Comunicação nova, como presente de Natal (nunca desconto).</td><td class="acao"></td></tr>
-<tr data-k="concurso"><td><b>Concurso cultural de Natal</b> · carrossel<br><a class="ver" href="https://drive.google.com/file/d/1sn8iQ2ZTe3paWC7FyB6Ahsgonys5QiJy/view" target="_blank" rel="noopener">▶ ver capa</a></td><td><span class="tag t-al">Em alteração</span></td><td>Capa nova, com foto e referência da Manu.</td><td class="acao"></td></tr>
-<tr data-k="araruama"><td><b>Primeiro pedido com presente, Araruama</b> · Reels<br><a class="ver" href="https://drive.google.com/file/d/1fXpJKBQLW8Mgm1Cg61nXDA4G4-O7GAum/view" target="_blank" rel="noopener">▶ ver</a></td><td><span class="tag t-al">Em alteração</span></td><td>Trocar o take final.</td><td class="acao"></td></tr>
-<tr data-k="story-natal"><td><b>Funcionamento no Natal</b> · story<br><a class="ver" href="https://drive.google.com/file/d/1oAfluE8TUqia4qZ9ZpwtFGQMoENj9FFa/view" target="_blank" rel="noopener">▶ ver</a></td><td><span class="tag t-al">Em alteração</span></td><td>Trocar a foto.</td><td class="acao"></td></tr>
-</table>
-<p style="font-size:13px;color:var(--sub);margin-top:10px">Em aprovação agora: nada, a Manu respondeu a fila toda em 14/12. Stories da Temakeria seguem sem agendamento no Postiz (a Manu cobre). Feed depois de 21/12 ainda vazio: o Emeric fecha até 18/12.</p>
+<section id="janeiro"><div class="wrap">
+<div class="num">06</div>
+<h2>Janeiro: <em>verão</em> com temaki</h2>
+<p class="sub">Primeira versão do plano, pra você partir dela e colocar o seu olhar. Janeiro é alta temporada em Araruama (praia, férias, turista). A Temakeria vira o almoço que resolve as férias e a janta de quem volta da praia. Em São Gonçalo, é o almoço de quem ficou na cidade. A faculdade está de férias.</p>
+<div class="g3">
+<div class="card"><h3>Ritmo</h3><p>1 peça de feed por dia, em horário fixo, mais stories todo dia a partir das 11h.</p></div>
+<div class="card"><h3>Três terços</h3><p>Institucional (marca, lojas, equipe), food porn elegante (produto como estrela) e orgânico com trend (gente nos 3 primeiros segundos).</p></div>
+<div class="card"><h3>Venda</h3><p>Campanha com nome, combo de verão e 8 dias de venda com cupom secreto. Um carrossel útil por semana pra subir salvamentos.</p></div>
+</div>
+<h3 style="margin-top:26px">O mês em cinco atos</h3>
+<div class="rolar"><table>
+<tr><th>Quando</th><th>Missão</th><th>Move</th></tr>
+<tr><td>01 a 03/01</td><td>A virada: primeira refeição de 2027, "esse é o seu sinal pra não cozinhar hoje"</td><td>Alcance</td></tr>
+<tr><td>04 a 10/01</td><td>Ano novo, meta nova: proteína no temaki, Dia de Reis, guia do almoço</td><td>Salvamentos</td></tr>
+<tr><td>11 a 17/01</td><td>Férias resolvidas: almoço de férias e última chance do PRESENTENATAL (15/01)</td><td>Pedidos</td></tr>
+<tr><td>18 a 24/01</td><td>Combo de verão: primeira rodada de venda com cupom secreto</td><td>Ticket e pedidos</td></tr>
+<tr><td>25 a 31/01</td><td>Esquenta: segunda rodada de venda e teaser do Carnaval</td><td>Pedidos e alcance</td></tr>
+</table></div>
+<p class="sub" style="margin-top:18px">A sua Calourada TMK (Copa das Atléticas, Combo Calouro) entra no radar de fevereiro e março, na volta às aulas.</p>
+</div></section>
+<section id="marca"><div class="wrap">
+<div class="num">07</div>
+<h2>A Temakeria em <em>1 minuto</em></h2>
+<div class="g2">
+<div class="card"><h3>Quem somos</h3><ul>
+<li>Marca de temaki e sushi que nasceu em São Paulo. O dono é embaixador do iFood e muito ativo nas redes.</li>
+<li>No Rio, desde 2025: São Gonçalo (loja com salão pequeno) e Araruama (inaugurada em 2026). Expansão pelo estado em 2027.</li>
+<li>Horário: todo dia, das 11h45 às 23h. SG abre aos domingos desde 06/12.</li>
+<li>Pedido: cardápio próprio, iFood, 99 e salão.</li>
+</ul></div>
+<div class="card"><h3>Pra quem falamos</h3><ul>
+<li>Universitários e jovens, e também famílias de São Gonçalo e da Região dos Lagos.</li>
+<li>Cerca de 80% mulheres, de 14 a 38 anos.</li>
+<li>Pico do público: domingo das 18h à meia-noite e segunda das 18h às 21h. Em Araruama, 78% dos pedidos caem entre 18h e 22h.</li>
+</ul></div>
+<div class="card"><h3>Como a marca fala</h3><ul>
+<li>Leve, jovem, direta. Frase curta, informação clara.</li>
+<li>Comida nos 3 primeiros segundos de todo vídeo e foto sempre real.</li>
+<li>A primeira linha da legenda dá fome, situação ou humor, nunca o preço. O fim pede uma ação só.</li>
+</ul></div>
+<div class="card"><h3 class="nao">O que não usar</h3><ul>
+<li>"Desconto", "grátis" e "oferta": falamos em presente e cupom secreto.</li>
+<li>A palavra "turma" e gíria de nicho.</li>
+<li>Travessão, reticências e hashtag na peça. Ponto final na peça e na copy.</li>
+<li>Texto em cima de rosto. Camarão em peça (não temos).</li>
+<li>Preço, cupom e condição só com o ok da Manu e da Alline.</li>
+</ul></div>
+<div class="card"><h3>Como a marca aparece</h3><ul>
+<li>Grafite #1A1A1A domina, laranja #EA8C3F é o único acento.</li>
+<li>Montserrat pesada, em caixa alta, com uma palavra em laranja.</li>
+<li>Textura seigaiha (as meias-luas) no fundo. Produto ambientado: tábua, mesa ou mão.</li>
+<li>A logo e a identidade são do franqueador: a gente adapta, não muda.</li>
+</ul></div>
+<div class="card"><h3>Pilares do conteúdo</h3><ul>
+<li><b>Produto e desejo:</b> close, textura, vontade.</li>
+<li><b>Gente e trend:</b> equipe, cliente, reação real, meme, POV.</li>
+<li><b>Relacionamento:</b> marcação com motivo, enquete, comunidade.</li>
+<li><b>Comercial:</b> campanha, combo, cupom e unidades.</li>
+</ul></div>
+</div>
+</div></section>
+<section id="numeros"><div class="wrap">
+<div class="num">08</div>
+<h2>Os <em>números</em> da conta</h2>
+<p class="sub">Do manual de social e do painel da TMK. O relatório completo está nos links.</p>
+<div class="g4">
+<div class="card"><div class="big">998 mil<small>views em outubro, o recorde do ano (chegada em Araruama e collabs)</small></div></div>
+<div class="card"><div class="big">523 mil<small>views em novembro, com 83,9 mil pessoas alcançadas</small></div></div>
+<div class="card"><div class="big">13,6 mil<small>seguidores em novembro (+768 no mês)</small></div></div>
+<div class="card"><div class="big">2,0%<small>de interação sobre o alcance nos 30 dias até 11/12</small></div></div>
+</div>
+<h3 style="margin-top:28px">Metas do 1º trimestre de 2027</h3>
+<div class="rolar"><table>
+<tr><th>Indicador</th><th>Hoje</th><th>Meta jan a mar</th><th>Distância</th></tr>
+<tr><td>Salvamentos em 30 dias</td><td>193</td><td>350</td><td>+81%, a maior distância</td></tr>
+<tr><td>Compartilhamentos em 30 dias</td><td>1.083</td><td>1.400</td><td>+29%</td></tr>
+<tr><td>Novos seguidores em 30 dias</td><td>1.067</td><td>1.300</td><td>+22%</td></tr>
+<tr><td>Interação sobre o alcance</td><td>2,0%</td><td>2,4%</td><td>+0,4 ponto</td></tr>
+<tr><td>Alcance em 30 dias</td><td>301 mil</td><td>320 mil</td><td>+6%</td></tr>
+<tr><td>Pedidos no cardápio de Araruama</td><td>147 por mês</td><td>178 por mês</td><td>+21%</td></tr>
+</table></div>
+<h3 style="margin-top:28px">O que a conta já ensinou</h3>
+<div class="g3">
+<div class="card"><p><b>Gente vende mais que peça bonita.</b> 8 dos 10 posts mais fortes têm gente na tela. Collab local puxa público novo: os 4 maiores posts de outubro foram collabs.</p></div>
+<div class="card"><p><b>Timing viraliza.</b> O post da chuva fez 100 mil views e o do GTA, 250 mil. Trend entra na mesma semana ou não entra.</p></div>
+<div class="card"><p><b>Falta conteúdo útil.</b> O público compartilha mas não salva (1 salvamento a cada 6 compartilhamentos). Post só bonito não circula: o Halloween estético teve zero compartilhamento.</p></div>
+</div>
+</div></section>
+<section id="viral"><div class="wrap">
+<div class="num">09</div>
+<h2>Estratégia <em>viral</em></h2>
+<p class="sub">A camada de execução de dezembro, que vale levar pra janeiro: como cada peça é feita pra ser enviada, salva e comentada.</p>
+<div class="g2">
+<div class="card"><h3>O que o Instagram premia hoje</h3><ul>
+<li><b>Envio por DM</b> é o sinal mais forte pra chegar em quem não segue.</li>
+<li><b>Original e real:</b> desde abril, repost e cara de montagem saem das recomendações, inclusive foto e carrossel.</li>
+<li><b>Isca é punida:</b> "marca 3 amigos" sem motivo perde alcance. Marcação com motivo concreto (dividir a ceia, o amigo secreto) não.</li>
+<li><b>Carrossel voltou:</b> é a peça de salvar, e com música entra na aba Reels.</li>
+<li><b>Trial Reels:</b> mostram o Reels primeiro só pra quem não segue. Bom laboratório de gancho.</li>
+</ul></div>
+<div class="card"><h3>As seis alavancas</h3><ul>
+<li><b>Feito pra mandar:</b> todo Reels responde "pra quem a pessoa vai enviar isso?"</li>
+<li><b>Close sensorial nos 3 primeiros segundos:</b> o crec do hot, o cream cheese, o maçarico, o shoyu caindo. Com som.</li>
+<li><b>Produto como acontecimento:</b> o Mini SushiTone cortado logo no início.</li>
+<li><b>Gente real da casa e do cliente:</b> o sushiman, a primeira mordida no salão.</li>
+<li><b>Carrossel útil:</b> guia, ranking, horário, com pedido de salvar com motivo.</li>
+<li><b>Teste de gancho:</b> toda semana uma peça sai em A e B. Ganha a que tiver mais envios em 72h.</li>
+</ul></div>
+<div class="card"><h3>Benchmark que inspira</h3><ul>
+<li><b>Sushi Saborô (RJ):</b> 5 mil encomendas de "sushittone" num Natal.</li>
+<li><b>Chili's:</b> o close do queijo levou o prato de 10% pra 15% das vendas.</li>
+<li><b>Cantinho da Vovó (SC):</b> 155 mil seguidores em 40 dias com gente real.</li>
+<li><b>Morango do amor:</b> trend recriada com o produto, 25 vezes mais pedidos.</li>
+</ul></div>
+<div class="card"><h3>Foto e medição</h3><ul>
+<li>Das 367 fotos do banco, 97% são de uma única sessão de estúdio. Prioridade: foto de uso, de quem está à mesa (mão, hashi, corte).</li>
+<li>Toda peça nasce com a meta que ela move e é lida em 72h no painel.</li>
+<li>Regra de corte: Reels de marcação com menos de 30 envios em 24h, o próximo gancho muda de ângulo.</li>
+<li>Toda segunda: leitura do que cada alavanca entregou.</li>
+</ul></div>
+</div>
+<h3 style="margin-top:26px">O que rodou antes de dezembro</h3>
+<div class="g3">
+<div class="card"><h3>Outubro</h3><p>Inauguração de Araruama o mês inteiro, Dia das Crianças (cupom DIA12), Dia dos Professores (cupom PROFESSOR, collab com o Vecchi) e Halloween. Recorde de 998 mil views.</p></div>
+<div class="card"><h3>Novembro</h3><p>"Gabarito da Fome" no ENEM e no Dia do Estudante, com o cupom revelado só nos stories. Black Friday com ofertas reveladas aos poucos e a Cyber Monday como última chance.</p></div>
+<div class="card"><h3>Dezembro</h3><p>Natal com temaki: Mini SushiTone, SG aos domingos, Ticket de Natal, contagem de pedidos e a primeira refeição de 2027.</p></div>
+</div>
 </div></section>
 <section id="pesquisa"><div class="wrap">
-<div class="num">01c · sua pesquisa</div>
+<div class="num">10</div>
 <h2>O que <em>você</em> trouxe</h2>
 <p class="sub">A pesquisa que você entregou pra Manu no processo. Ela serve de base: os trends e o diagnóstico ajudam na leitura de dezembro e no planejamento de janeiro, e a Calourada entra no radar de fevereiro e março.</p>
 
@@ -203,256 +417,18 @@ footer{padding:36px 0 60px;color:var(--sub);font-size:13px}
 <li><b>Conteúdo:</b> Reels "POV: primeira semana de aula e você ainda não conhece ninguém", carrossel "Guia de sobrevivência do calouro", stories com enquete, ranking e cupom.</li>
 </ul></div>
 <div class="card"><h3>Fases e medição</h3>
-<table>
+<div class="rolar"><table>
 <tr><th>Fase</th><th>Quando</th><th>Ação</th></tr>
 <tr><td>Aquecimento</td><td>2 semanas antes</td><td>Fechar parcerias, enquetes, contagem regressiva</td></tr>
 <tr><td>Lançamento</td><td>1ª semana de aula</td><td>Reels principal, cupons, influs</td></tr>
 <tr><td>Sustentação</td><td>2ª a 4ª semana</td><td>Ranking semanal, repost de clientes, bastidor</td></tr>
 <tr><td>Encerramento</td><td>Última semana</td><td>Turma vencedora, entrega do prêmio</td></tr>
-</table>
+</table></div>
 <p style="font-size:13px">Medir: pedidos com cupom, variação de pedidos, alcance e envios dos Reels, seguidores novos e marcações. Metas a partir do histórico.</p></div>
 </div>
 </div></section>
-<section id="semana"><div class="wrap">
-<div class="num">02</div>
-<h2>Sua primeira <em>semana</em></h2>
-<p class="sub">Por onde começar, dia a dia. Clique nos itens da lista final pra ir marcando (fica salvo neste navegador).</p>
-<div class="tl">
-<div class="dia"><b>Seg 14/12</b><div>Call de boas-vindas com a Manu. Convites pro Notion (como convidada), Drive e Postiz. Criar o e-mail de trabalho e mandar pra Manu.</div></div>
-<div class="dia"><b>Ter 15/12</b><div>Call às 11h30 com a Manu e o Emeric (passagem de bastão). Estudar a marca: manual de social, painel, resultados de 2026 e esta página. Começar a acompanhar a conta: comentários, directs e o que está programado.</div></div>
-<div class="dia"><b>Qua 16/12</b><div>Trazer pra Manu a sua leitura de dezembro (o que pode melhorar no programado). Sessão de fotos da OLV Sushi, com fotógrafo (a data pode mudar, a Manu confirma); se rolar, captar conteúdo da Temakeria também.</div></div>
-<div class="dia"><b>Qui 17/12</b><div>Onboarding técnico com a Manu e o Matheus, com o que você já adiantou no manual: GitHub, Postiz, 1Password e a implementação do seu agente. Seguir a transição com o Emeric.</div></div>
-<div class="dia"><b>Sex 18/12</b><div>Último dia do Emeric: dezembro fechado, agendado e checado. A partir daqui a conta é sua.</div></div>
-<div class="dia"><b>Até qua 23/12</b><div>Janeiro (e o rascunho de fevereiro) planejado no Notion e aprovado com a Manu. Depois do onboarding técnico, o planejamento passa pro GitHub. De 24/12 a 03/01 é o recesso, com a conta agendada.</div></div>
-</div>
-<h3 style="margin-top:30px">Checklist da semana</h3>
-<ul class="check" id="chk">
-<li>Ler o manual de social da Temakeria inteiro</li>
-<li>Ler o painel da TMK, o resultado de 2026 e o plano de janeiro</li>
-<li>Rolar o perfil e anotar 3 coisas que funcionam e 3 que mudaria</li>
-<li>Conversar com o Emeric: agendados, influs em andamento, pendências, acessos</li>
-<li>Captar conteúdo da Temakeria na sessão de quarta</li>
-<li>Responder comentários e directs às 11h e às 18h</li>
-<li>Entregar o check de dezembro pra Manu</li>
-<li>Montar o planejamento de janeiro no Notion (página da Temakeria) e mandar pra aprovação</li>
-<li>Abrir o MEI (a Raquel, do financeiro, te orienta)</li>
-<li>Mandar o e-mail de trabalho pra Manu</li>
-<li>Leitura de dezembro: marcar "tem potencial" ou "não tem" no programado e levar as sugestões pra Manu</li>
-<li>Listar os posts que mais deram certo e pensar como replicar em outro formato e gancho</li>
-<li>Se der, testar um trend ou meme e uma sequência de stories interativos</li>
-<li>Rascunho de fevereiro, depois de janeiro</li>
-</ul>
-</div></section>
-
-<section id="marca"><div class="wrap">
-<div class="num">03</div>
-<h2>A Temakeria em <em>1 minuto</em></h2>
-<div class="g2">
-<div class="card"><h3>Quem somos</h3><ul>
-<li>Marca de temaki e sushi que nasceu em São Paulo. O dono é embaixador do iFood e muito ativo nas redes.</li>
-<li>No Rio, desde 2025: São Gonçalo (loja com salão pequeno) e Araruama (inaugurada em 2026). Expansão pelo estado em 2027.</li>
-<li>Horário: todo dia, das 11h45 às 23h. SG abre aos domingos desde 06/12.</li>
-<li>Pedido: cardápio próprio, iFood, 99 e salão.</li>
-</ul></div>
-<div class="card"><h3>Pra quem falamos</h3><ul>
-<li>Universitários e jovens, e também famílias de São Gonçalo e da Região dos Lagos.</li>
-<li>Cerca de 80% mulheres, de 14 a 38 anos.</li>
-<li>Pico do público: domingo das 18h à meia-noite e segunda das 18h às 21h. Em Araruama, 78% dos pedidos caem entre 18h e 22h.</li>
-</ul></div>
-<div class="card"><h3>Como a marca fala</h3><ul>
-<li>Leve, jovem, direta. Frase curta, informação clara.</li>
-<li>Comida nos 3 primeiros segundos de todo vídeo e foto sempre real.</li>
-<li>A primeira linha da legenda dá fome, situação ou humor, nunca o preço. O fim pede uma ação só.</li>
-</ul></div>
-<div class="card"><h3 class="nao">O que não usar</h3><ul>
-<li>"Desconto", "grátis" e "oferta": falamos em presente e cupom secreto.</li>
-<li>A palavra "turma" e gíria de nicho.</li>
-<li>Travessão, reticências e hashtag na peça. Ponto final na peça e na copy.</li>
-<li>Texto em cima de rosto. Camarão em peça (não temos).</li>
-<li>Preço, cupom e condição só com o ok da Manu e da Alline.</li>
-</ul></div>
-<div class="card"><h3>Como a marca aparece</h3><ul>
-<li>Grafite #1A1A1A domina, laranja #EA8C3F é o único acento.</li>
-<li>Montserrat pesada, em caixa alta, com uma palavra em laranja.</li>
-<li>Textura seigaiha (as meias-luas) no fundo. Produto ambientado: tábua, mesa ou mão.</li>
-<li>A logo e a identidade são do franqueador: a gente adapta, não muda.</li>
-</ul></div>
-<div class="card"><h3>Pilares do conteúdo</h3><ul>
-<li><b>Produto e desejo:</b> close, textura, vontade.</li>
-<li><b>Gente e trend:</b> equipe, cliente, reação real, meme, POV.</li>
-<li><b>Relacionamento:</b> marcação com motivo, enquete, comunidade.</li>
-<li><b>Comercial:</b> campanha, combo, cupom e unidades.</li>
-</ul></div>
-</div>
-</div></section>
-
-<section id="numeros"><div class="wrap">
-<div class="num">04</div>
-<h2>Os <em>números</em> da conta</h2>
-<p class="sub">Do manual de social e do painel da TMK. O relatório completo está nos links.</p>
-<div class="g4">
-<div class="card"><div class="big">998 mil<small>views em outubro, o recorde do ano (chegada em Araruama e collabs)</small></div></div>
-<div class="card"><div class="big">523 mil<small>views em novembro, com 83,9 mil pessoas alcançadas</small></div></div>
-<div class="card"><div class="big">13,6 mil<small>seguidores em novembro (+768 no mês)</small></div></div>
-<div class="card"><div class="big">2,0%<small>de interação sobre o alcance nos 30 dias até 11/12</small></div></div>
-</div>
-<h3 style="margin-top:28px">Metas do 1º trimestre de 2027</h3>
-<table>
-<tr><th>Indicador</th><th>Hoje</th><th>Meta jan a mar</th><th>Distância</th></tr>
-<tr><td>Salvamentos em 30 dias</td><td>193</td><td>350</td><td>+81%, a maior distância</td></tr>
-<tr><td>Compartilhamentos em 30 dias</td><td>1.083</td><td>1.400</td><td>+29%</td></tr>
-<tr><td>Novos seguidores em 30 dias</td><td>1.067</td><td>1.300</td><td>+22%</td></tr>
-<tr><td>Interação sobre o alcance</td><td>2,0%</td><td>2,4%</td><td>+0,4 ponto</td></tr>
-<tr><td>Alcance em 30 dias</td><td>301 mil</td><td>320 mil</td><td>+6%</td></tr>
-<tr><td>Pedidos no cardápio de Araruama</td><td>147 por mês</td><td>178 por mês</td><td>+21%</td></tr>
-</table>
-<h3 style="margin-top:28px">O que a conta já ensinou</h3>
-<div class="g3">
-<div class="card"><p><b>Gente vende mais que peça bonita.</b> 8 dos 10 posts mais fortes têm gente na tela. Collab local puxa público novo: os 4 maiores posts de outubro foram collabs.</p></div>
-<div class="card"><p><b>Timing viraliza.</b> O post da chuva fez 100 mil views e o do GTA, 250 mil. Trend entra na mesma semana ou não entra.</p></div>
-<div class="card"><p><b>Falta conteúdo útil.</b> O público compartilha mas não salva (1 salvamento a cada 6 compartilhamentos). Post só bonito não circula: o Halloween estético teve zero compartilhamento.</p></div>
-</div>
-</div></section>
-
-<section id="dezembro"><div class="wrap">
-<div class="num">05</div>
-<h2>O que está <em>rodando</em> em dezembro</h2>
-<p class="sub">Campanha "Natal com temaki": até no Natal, o pedido é temaki. Está agendado e o Emeric fecha até 18/12. Seu papel aqui é conferir e cuidar da conversa.</p>
-<div class="g3">
-<div class="card"><h3>Ato 1 · 01 a 13/12</h3><p>A novidade chegou: Mini SushiTone no cardápio, SG aos domingos, retrospectiva 2026 e collabs com o Mini SushiTone.</p></div>
-<div class="card"><h3>Ato 2 · 14 a 25/12</h3><p>O Natal pede temaki: prova social, jantar de sexta com o 13º (18/12), contagem de pedidos nos stories até 23/12 e a ceia alternativa em 25/12.</p></div>
-<div class="card"><h3>Ato 3 · 26/12 a 01/01</h3><p>A virada: sábado leve depois da ceia, lançamentos do ano no cardápio (29/12) e a primeira refeição de 2027 (01/01).</p></div>
-</div>
-<div class="g2" style="margin-top:16px">
-<div class="card"><h3>Ticket de Natal</h3><ul>
-<li>500 tickets impressos vão nos pedidos de SG e Araruama, até acabarem.</li>
-<li>Presente: 1 porção de Hot Rolls Tradicionais no próximo pedido acima de R$ 75, com o cupom PRESENTENATAL.</li>
-<li>Vale até 15/01/2027. Em 25/12, quem pedir com o cupom FELIZNATAL também leva o ticket.</li>
-<li>Na comunicação é sempre presente, nunca desconto.</li>
-</ul></div>
-<div class="card"><h3>Funcionamento nas festas</h3>
-<table>
-<tr><th>Unidade</th><th>24/12</th><th>25/12</th><th>31/12</th><th>01/01</th></tr>
-<tr><td>Araruama</td><td>Fechado</td><td>A partir das 18h</td><td>Fechado</td><td>Normal</td></tr>
-<tr><td>São Gonçalo</td><td>Fechado</td><td>Normal</td><td>Fechado</td><td>Normal</td></tr>
-</table>
-<p style="font-size:13px">Normal = 11h45 às 23h. Toda peça que fala de horário usa esta tabela.</p>
-</div>
-</div>
-</div></section>
-
-<section id="fila"><div class="wrap">
-<div class="num">05b</div>
-<h2>Agendado e em <em>aprovação</em></h2>
-<p class="sub">Retrato de 14/12 à noite, cruzando o Postiz com o painel da TMK. A fila muda todo dia: a versão viva está no painel (abas Produção e agenda, e Aprovação).</p>
-<div class="g2">
-<div class="card"><h3>Tudo que está agendado no Postiz</h3>
-<table>
-<tr><th>Quando</th><th>Tipo</th><th>Peça e legenda</th></tr>
-<tr><td>Ter 15/12 · 18h</td><td>Feed · carrossel</td><td><b>Monte sua ceia.</b> "Monta aqui a sua ceia de Natal com temaki / Escolhe um de cada e comenta a sua, na ordem / Salva pra não esquecer no dia 25"</td></tr>
-<tr><td>Sex 18/12 · 19h</td><td>Feed · Reels</td><td><b>Como nasce um Mini SushiTone, ep. 1.</b> "Do arroz na alga até abrir ao meio / Nesse Natal, leva ele pra sua ceia"</td></tr>
-<tr><td>Dom 20/12 · 10h30</td><td>Feed · Reels</td><td><b>Temaki de 0 a 100, domingos.</b> "Quem nunca prometeu cozinhar no domingo e desistiu no meio da manhã"</td></tr>
-<tr><td>Seg 21/12 · 19h</td><td>Feed · Reels</td><td><b>Peça o seu Natal antes da folga.</b> "Dia 24 a gente folga e vai pra ceia da vó / Então garante o seu japa até o dia 23"</td></tr>
-</table>
-<p style="font-size:13px;margin-top:10px"><b>Stories:</b> nenhum story da Temakeria agendado no Postiz a partir de 14/12. A Manu alinha com você e com o Emeric como ficam os stories até o fim do ano.</p>
-<p style="font-size:13px"><b>Feed depois de 21/12:</b> ainda sem nada agendado. Ceia alternativa (25/12), sábado pós-ceia (26/12), lançamentos do ano (29/12), aviso de 31/12 e primeira refeição de 2027 (01/01) entram até 18/12.</p>
-</div>
-<div class="card"><h3>Fila de aprovação</h3><p>A Manu respondeu a fila inteira em 14/12 à noite. O status de cada peça (aprovado, falta agendar, em alteração) está na <a href="#foco">curadoria desta semana</a>, onde você marca o que tem potencial e o que sai.</p></div>
-</div>
-<div class="g3" style="margin-top:16px">
-<div class="card"><h3>Em produção</h3><p>Calendário de dezembro, controle de parceiros de dezembro e calendário de janeiro de 2027 (a sua frente).</p></div>
-<div class="card"><h3>Como funciona a fila</h3><p>Cada peça tem um card. A Manu responde Sim ou Não. Aprovar não é agendar: o agendamento no Postiz é feito à mão, depois de ler os comentários do card.</p></div>
-<div class="card"><h3>Seu papel aqui</h3><p>Conferir a fila com o seu olhar, apontar o que ajustaria e garantir que nada de dezembro fique sem agendar até 18/12.</p></div>
-</div>
-</div></section>
-
-<section id="viral"><div class="wrap">
-<div class="num">05c</div>
-<h2>Estratégia <em>viral</em></h2>
-<p class="sub">A camada de execução de dezembro, que vale levar pra janeiro: como cada peça é feita pra ser enviada, salva e comentada.</p>
-<div class="g2">
-<div class="card"><h3>O que o Instagram premia hoje</h3><ul>
-<li><b>Envio por DM</b> é o sinal mais forte pra chegar em quem não segue.</li>
-<li><b>Original e real:</b> desde abril, repost e cara de montagem saem das recomendações, inclusive foto e carrossel.</li>
-<li><b>Isca é punida:</b> "marca 3 amigos" sem motivo perde alcance. Marcação com motivo concreto (dividir a ceia, o amigo secreto) não.</li>
-<li><b>Carrossel voltou:</b> é a peça de salvar, e com música entra na aba Reels.</li>
-<li><b>Trial Reels:</b> mostram o Reels primeiro só pra quem não segue. Bom laboratório de gancho.</li>
-</ul></div>
-<div class="card"><h3>As seis alavancas</h3><ul>
-<li><b>Feito pra mandar:</b> todo Reels responde "pra quem a pessoa vai enviar isso?"</li>
-<li><b>Close sensorial nos 3 primeiros segundos:</b> o crec do hot, o cream cheese, o maçarico, o shoyu caindo. Com som.</li>
-<li><b>Produto como acontecimento:</b> o Mini SushiTone cortado logo no início.</li>
-<li><b>Gente real da casa e do cliente:</b> o sushiman, a primeira mordida no salão.</li>
-<li><b>Carrossel útil:</b> guia, ranking, horário, com pedido de salvar com motivo.</li>
-<li><b>Teste de gancho:</b> toda semana uma peça sai em A e B. Ganha a que tiver mais envios em 72h.</li>
-</ul></div>
-<div class="card"><h3>Benchmark que inspira</h3><ul>
-<li><b>Sushi Saborô (RJ):</b> 5 mil encomendas de "sushittone" num Natal.</li>
-<li><b>Chili's:</b> o close do queijo levou o prato de 10% pra 15% das vendas.</li>
-<li><b>Cantinho da Vovó (SC):</b> 155 mil seguidores em 40 dias com gente real.</li>
-<li><b>Morango do amor:</b> trend recriada com o produto, 25 vezes mais pedidos.</li>
-</ul></div>
-<div class="card"><h3>Foto e medição</h3><ul>
-<li>Das 367 fotos do banco, 97% são de uma única sessão de estúdio. Prioridade: foto de uso, de quem está à mesa (mão, hashi, corte).</li>
-<li>Toda peça nasce com a meta que ela move e é lida em 72h no painel.</li>
-<li>Regra de corte: Reels de marcação com menos de 30 envios em 24h, o próximo gancho muda de ângulo.</li>
-<li>Toda segunda: leitura do que cada alavanca entregou.</li>
-</ul></div>
-</div>
-<h3 style="margin-top:26px">O que rodou antes de dezembro</h3>
-<div class="g3">
-<div class="card"><h3>Outubro</h3><p>Inauguração de Araruama o mês inteiro, Dia das Crianças (cupom DIA12), Dia dos Professores (cupom PROFESSOR, collab com o Vecchi) e Halloween. Recorde de 998 mil views.</p></div>
-<div class="card"><h3>Novembro</h3><p>"Gabarito da Fome" no ENEM e no Dia do Estudante, com o cupom revelado só nos stories. Black Friday com ofertas reveladas aos poucos e a Cyber Monday como última chance.</p></div>
-<div class="card"><h3>Dezembro</h3><p>Natal com temaki: Mini SushiTone, SG aos domingos, Ticket de Natal, contagem de pedidos e a primeira refeição de 2027.</p></div>
-</div>
-</div></section>
-
-<section id="janeiro"><div class="wrap">
-<div class="num">06</div>
-<h2>Janeiro: <em>verão</em> com temaki</h2>
-<p class="sub">Primeira versão do plano, pra você partir dela e colocar o seu olhar. Janeiro é alta temporada em Araruama (praia, férias, turista). A Temakeria vira o almoço que resolve as férias e a janta de quem volta da praia. Em São Gonçalo, é o almoço de quem ficou na cidade. A faculdade está de férias.</p>
-<div class="g3">
-<div class="card"><h3>Ritmo</h3><p>1 peça de feed por dia, em horário fixo, mais stories todo dia a partir das 11h.</p></div>
-<div class="card"><h3>Três terços</h3><p>Institucional (marca, lojas, equipe), food porn elegante (produto como estrela) e orgânico com trend (gente nos 3 primeiros segundos).</p></div>
-<div class="card"><h3>Venda</h3><p>Campanha com nome, combo de verão e 8 dias de venda com cupom secreto. Um carrossel útil por semana pra subir salvamentos.</p></div>
-</div>
-<h3 style="margin-top:26px">O mês em cinco atos</h3>
-<table>
-<tr><th>Quando</th><th>Missão</th><th>Move</th></tr>
-<tr><td>01 a 03/01</td><td>A virada: primeira refeição de 2027, "esse é o seu sinal pra não cozinhar hoje"</td><td>Alcance</td></tr>
-<tr><td>04 a 10/01</td><td>Ano novo, meta nova: proteína no temaki, Dia de Reis, guia do almoço</td><td>Salvamentos</td></tr>
-<tr><td>11 a 17/01</td><td>Férias resolvidas: almoço de férias e última chance do PRESENTENATAL (15/01)</td><td>Pedidos</td></tr>
-<tr><td>18 a 24/01</td><td>Combo de verão: primeira rodada de venda com cupom secreto</td><td>Ticket e pedidos</td></tr>
-<tr><td>25 a 31/01</td><td>Esquenta: segunda rodada de venda e teaser do Carnaval</td><td>Pedidos e alcance</td></tr>
-</table>
-<p class="sub" style="margin-top:18px">A sua Calourada TMK (Copa das Atléticas, Combo Calouro) entra no radar de fevereiro e março, na volta às aulas.</p>
-</div></section>
-
-<section id="social"><div class="wrap">
-<div class="num">07</div>
-<h2>A conta <em>viva</em> todo dia</h2>
-<p class="sub">O problema não é flopar. É deixar o post parado, sem conversa.</p>
-<div class="g2">
-<div class="card"><h3>Rotina</h3><ul>
-<li><b>11h e 18h:</b> comentários, directs, solicitações e respostas de story.</li>
-<li><b>Na hora do post:</b> responder as primeiras pessoas e levar pro story.</li>
-<li><b>30 min depois:</b> se não andou, engaje, responda antigos sem resposta e puxe conversa.</li>
-<li><b>Repost:</b> quem marca a Temakeria entra no story no mesmo dia (em 24h some).</li>
-<li><b>30 min por dia</b> de trends no TikTok, Instagram e X.</li>
-</ul></div>
-<div class="card"><h3>Como responder</h3><ul>
-<li><b>Elogio:</b> agradeça pelo nome e devolva uma pergunta.</li>
-<li><b>Dúvida:</b> responda curto em público e complete na DM.</li>
-<li><b>Qual loja?</b> Pergunte se está mais perto de SG ou de Araruama e mande o WhatsApp certo. No direct, digitar "oi" puxa a mensagem pronta.</li>
-<li><b>Reclamação:</b> acolha, peça desculpa, leve pra DM e pro WhatsApp da loja. Não apague.</li>
-<li><b>Ofensa ou spam:</b> oculte e avise a Manu.</li>
-<li><b>Nunca</b> prometer reembolso, cupom ou troca sem a loja ou a Manu.</li>
-</ul></div>
-</div>
-</div></section>
-
 <section id="sushi"><div class="wrap">
-<div class="num">08</div>
+<div class="num">11</div>
 <h2>OLV <em>Sushi</em></h2>
 <p class="sub">A nova marca de sushi do grupo, que você também vai cuidar. Por enquanto é confidencial: nada de post, story ou print até o lançamento.</p>
 <div class="g3">
@@ -467,15 +443,15 @@ footer{padding:36px 0 60px;color:var(--sub);font-size:13px}
 <li>Quem se cadastrar ganha um presente no primeiro pedido.</li>
 </ul></div>
 <div class="card"><h3>Datas</h3><ul>
-<li><b>Qua 16/12:</b> fotos do cardápio com fotógrafo (pode mudar).</li>
+
 <li><b>31/12:</b> pré-lançamento no Réveillon.</li>
+<li><b>Janeiro de 2027:</b> fotos do cardápio com fotógrafo.</li>
 <li><b>Jan e fev de 2027:</b> lançamento completo.</li>
 </ul></div>
 </div>
 </div></section>
-
 <section id="time"><div class="wrap">
-<div class="num">09</div>
+<div class="num">12</div>
 <h2>Como a gente <em>trabalha</em></h2>
 <div class="g2">
 <div class="card"><h3>O fluxo do mês</h3><ul>
@@ -500,18 +476,17 @@ footer{padding:36px 0 60px;color:var(--sub);font-size:13px}
 </ul></div>
 <div class="card"><h3>Ferramentas</h3><ul>
 <li><b>Drive:</b> arquivos e imagens da marca.</li>
-<li><b>Notion:</b> onde você planeja janeiro e fevereiro nesta primeira semana (página da Temakeria: pilares, linhas editoriais, calendário). Depois o agente passa tudo pro GitHub e mantém os dois sincronizados.</li>
+<li><b>Notion:</b> onde você planeja janeiro e fevereiro (página da Temakeria: pilares, linhas editoriais, calendário).</li>
 <li><b>Meta Business Suite:</b> métricas e mensagens.</li>
 <li><b>Postiz:</b> agendamento e relatório (faz o papel do mLabs).</li>
 <li><b>CapCut e Canva:</b> edição e arte.</li>
-<li><b>GitHub e agente:</b> as demandas da marca e o agente que automatiza o operacional. Entram no onboarding técnico, na quinta (17/12). Até lá, tudo no manual.</li>
+<li><b>GitHub e agente de IA:</b> entram numa próxima etapa. Até lá, tudo manual, com este painel como base.</li>
 <li><b>1Password:</b> senhas, nunca em documento ou WhatsApp (acesso em breve).</li>
 </ul></div>
 </div>
 </div></section>
-
 <section id="drive"><div class="wrap">
-<div class="num">09b</div>
+<div class="num">13</div>
 <h2>No <em>Drive</em></h2>
 <p class="sub">Material bruto e aprovado pra aproveitar. As pastas abrem depois que a Manu liberar o acesso no seu e-mail.</p>
 <div class="links">
@@ -524,14 +499,13 @@ footer{padding:36px 0 60px;color:var(--sub);font-size:13px}
 <a href="https://drive.google.com/drive/folders/1LJZGLS6TaqTBNrgeitH2xGOMK0z184OU" target="_blank"><b>Marca</b><span>Manual de marca, paleta, selo e regras de tipografia</span></a>
 </div>
 </div></section>
-
 <section id="links"><div class="wrap">
-<div class="num">10</div>
+<div class="num">14</div>
 <h2>Pra <em>estudar</em></h2>
 <p class="sub">Na ordem em que vale a pena ler.</p>
 <div class="links">
 <a href="https://dev-seven7.github.io/encerramento-luiza/manual-temakeria/" target="_blank"><b>1 · Manual de social da Temakeria</b><span>Tom, rotina, stories, comentários, influs, roteiro e relatório. O mais importante.</span></a>
-<a href="https://dev-seven7.github.io/tmk-painel/" target="_blank"><b>2 · Painel da TMK</b><span>Visão geral da conta e das metas</span></a>
+<a href="https://dev-seven7.github.io/tmk-painel/" target="_blank"><b>2 · Painel anterior da TMK</b><span>Histórico e metas, com dados até 14/12. Pra agenda, use esta página</span></a>
 <a href="https://dev-seven7.github.io/relatorio-social-out26/luiza-2026/temakeria/" target="_blank"><b>3 · Resultados da Temakeria em 2026</b><span>O ano da conta, mês a mês</span></a>
 <a href="https://dev-seven7.github.io/tmk-painel/dezembro-26/" target="_blank"><b>4 · Calendário de dezembro</b><span>Natal com temaki, peça a peça</span></a>
 <a href="https://dev-seven7.github.io/tmk-painel/apresentacao-dez/" target="_blank"><b>5 · Apresentação de dezembro</b><span>Como batemos dezembro</span></a>
@@ -543,39 +517,70 @@ footer{padding:36px 0 60px;color:var(--sub);font-size:13px}
 <a href="https://drive.google.com/file/d/1VRZD00w1YoC8wFuMmj0FbAcDHvSHFhLF/view" target="_blank"><b>11 · Manual de marca da Temakeria (v2, 02/12)</b><span>Paleta, selo, tipografia e composição. PDF no Drive da marca</span></a>
 </div>
 </div></section>
-
 <section id="acessos"><div class="wrap">
-<div class="num">11</div>
+<div class="num">15</div>
 <h2><em>Acessos</em></h2>
-<div class="g2">
-<div class="card"><h3>Agora</h3><ul>
-<li>Google Drive: pastas da Temakeria (já liberadas)</li>
-<li>CapCut, pra já adiantar edições</li>
-<li>Notion, como convidada</li>
-<li>Postiz</li>
-<li>Instagram da Temakeria (se o login travar, avise a Manu)</li>
-<li>Grupo do marketing no WhatsApp</li>
-<li>Todas as páginas desta lista</li>
-</ul></div>
-<div class="card"><h3>No onboarding técnico (qui 17/12)</h3><ul>
-<li>E-mail de trabalho</li>
-<li>GitHub (criar a conta com o e-mail de trabalho)</li>
-<li>Agente de IA</li>
-<li>1Password, com as senhas das contas</li>
-<li>Meta Business Suite</li>
-</ul></div>
+<div class="g3">
+<div class="card"><h3>Já liberados</h3><ul><li>Google Drive, pastas da Temakeria</li><li>Notion</li></ul></div>
+<div class="card"><h3>Em liberação</h3><ul><li>CapCut, pra edição de vídeo</li><li>Canva, pras artes</li><li>Claude, pra apoio em texto e ideias</li><li>Instagram e Postiz: a Manu confirma com você na call</li></ul></div>
+<div class="card"><h3>Próxima etapa</h3><ul><li>Agente de IA, com a instalação dos programas no seu computador</li><li>GitHub</li><li>1Password, com as senhas</li><li>Meta Business Suite</li></ul></div>
 </div>
 </div></section>
 
-<footer><div class="wrap">Feito pro onboarding da Victoria · Grupo ROB · Marketing · dezembro de 2026</div></footer>
+<footer><div class="wrap">Temakeria Universitária · Grupo ROB · Marketing</div></footer>
 
 <script>
-(function(){var K='onb-victoria-chk',s={};try{s=JSON.parse(localStorage.getItem(K)||'{}')||{}}catch(e){}
-document.querySelectorAll('#chk li').forEach(function(li,i){if(s[i])li.classList.add('ok');li.addEventListener('click',function(){li.classList.toggle('ok');s[i]=li.classList.contains('ok');try{localStorage.setItem(K,JSON.stringify(s))}catch(e){}})})})();
-(function(){var K='onb-victoria-cur',s={};try{s=JSON.parse(localStorage.getItem(K)||'{}')||{}}catch(e){}
-document.querySelectorAll('#cur tr[data-k]').forEach(function(tr){var k=tr.dataset.k,td=tr.querySelector('.acao');
-[['sim','Tem potencial'],['nao','Não tem']].forEach(function(o){var b=document.createElement('button');b.className=o[0]+(s[k]===o[0]?' on':'');b.textContent=o[1];b.type='button';
-b.onclick=function(){s[k]=(s[k]===o[0])?null:o[0];td.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',s[k]&&x.classList.contains(s[k]))});try{localStorage.setItem(K,JSON.stringify(s))}catch(e){}};td.appendChild(b);td.appendChild(document.createTextNode(' '))})})})();
+(function(){
+var W='https://checks-time-mkt.grupo-rob-mkt.workers.dev',FIM='2027-01-01',DS=['dom','seg','ter','qua','qui','sex','sáb'];
+var P={posts:{},demandas:{}},D=null,C={},$=function(i){return document.getElementById(i)};
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function brt(d){return new Date((d?new Date(d).getTime():Date.now())-3*36e5).toISOString()}
+function nomeDia(d){return DS[new Date(d+'T12:00:00Z').getUTCDay()]+' '+d.slice(8)+'/'+d.slice(5,7)}
+function soma1(d){return new Date(new Date(d+'T12:00:00Z').getTime()+864e5).toISOString().slice(0,10)}
+function hora(h){return h.replace(':00','h').replace(':','h')}
+function J(u,o){return fetch(u,o).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()})}
+function nome(p){var x=P.posts[p.id];return x?x[0]:(p.legenda?p.legenda.split(' / ')[0]:'Story sem título')}
+var FOCO={
+'2026-12-17':['Conhecer o painel e a agenda de dezembro','Ler o manual de social','Anotar as dúvidas pra call'],
+'2026-12-18':['Call de integração com a Manu','Depois do ok dela: comentários e directs às 11h e às 18h','Começa o Ticket de Natal: trazer uma ideia de conteúdo'],
+'2026-12-19':['Acompanhar a conversa nos posts do fim de semana'],
+'2026-12-20':['Acompanhar a conversa nos posts do fim de semana'],
+'2026-12-21':['Comentários e directs às 11h e às 18h','Propor conteúdo pros dias vazios','Avançar no calendário de janeiro'],
+'2026-12-22':['Comentários e directs às 11h e às 18h','Finalizar as peças de 28/12 a 01/01','Revisar janeiro com a Manu'],
+'2026-12-23':['Conferir se tudo está agendado até 03/01','Fechar o calendário de janeiro','Responder tudo antes do recesso']};
+function linha(p,cur){var l=el('div','linha');l.appendChild(el('div','hr',hora(p.hora)));var t=el('div');t.appendChild(el('span','tag t-'+p.tipo,p.tipo==='story'?'Story':'Feed'));l.appendChild(t);
+var m=el('div');m.appendChild(el('b','',nome(p)));var x=P.posts[p.id];if(x){m.appendChild(document.createTextNode(' '));var a=el('a','ver','Ver peça');a.href='https://drive.google.com/file/d/'+x[1]+'/view';a.target='_blank';a.rel='noopener';m.appendChild(a)}
+if(cur&&p.legenda)m.appendChild(el('small','',p.legenda));l.appendChild(m);
+if(cur){var c=el('div','cur2');[['sim','Tem potencial'],['nao','Não tem']].forEach(function(o){var k='cur:'+p.id,on=C[k]&&C[k].t===o[0],b=el('button',o[0]+(on?' on':''),o[1]);b.type='button';b.setAttribute('aria-pressed',on?'true':'false');b.onclick=function(){grava(k,on?null:o[0])};c.appendChild(b)});l.appendChild(c)}
+return l}
+function grava(k,t){var antes=C[k];if(t)C[k]={t:t};else delete C[k];pinta();
+J(W+'/s/victoria',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({k:k,v:!!t,t:t||'',by:'Victoria'})}).then(function(r){C=r;pinta()}).catch(function(){if(antes)C[k]=antes;else delete C[k];pinta();$('quando').textContent='Não consegui salvar a marcação. Tente de novo.'})}
+function pinta(){
+document.querySelectorAll('#chk li').forEach(function(li){var on=!!C['chk:'+li.dataset.k];li.classList.toggle('ok',on);li.setAttribute('aria-checked',on?'true':'false')});
+if(!D)return;
+var agora=brt(),hoje=agora.slice(0,10),hm=agora.slice(0,16).replace('T',''),ag=(D.agenda||[]).filter(function(p){return p.dia+p.hora>=hm});
+$('foco-t').textContent='Foco do dia · '+nomeDia(hoje);var fl=$('foco-l');fl.textContent='';(FOCO[hoje]||['Comentários e directs às 11h e às 18h','Conferir os posts do dia','Olhar os dias vazios da agenda']).forEach(function(x){fl.appendChild(el('li','',x))});
+var px=$('prox');px.textContent='';ag.slice(0,4).forEach(function(p){var l=linha(p,false);l.firstChild.textContent=p.dia===hoje?hora(p.hora):p.dia.slice(8)+'/'+p.dia.slice(5,7)+' '+hora(p.hora);px.appendChild(l)});if(!ag.length)px.appendChild(el('p','','Nada agendado daqui pra frente.'));
+var n=D.numeros||{},ns=$('nums');ns.textContent='';[['views','visualizações'],['seguidores','novos seguidores'],['compart','compartilhamentos'],['salvos','salvamentos']].forEach(function(x){if(n[x[0]]==null)return;var c=el('div','card'),b=el('div','big',n[x[0]].toLocaleString('pt-BR'));b.appendChild(el('small','',x[1]));c.appendChild(b);ns.appendChild(c)});
+var A=$('agenda'),sf=[],ss=[],dup=[];A.textContent='';
+var ult=(D.agenda||[]).reduce(function(m,p){return p.dia>m?p.dia:m},FIM);if(hoje>FIM&&ult===FIM)ult=hoje;
+for(var d=hoje;d<=ult;d=soma1(d)){var todos=(D.agenda||[]).concat(D.publicados||[]).filter(function(p){return p.dia===d}).sort(function(a,b){return a.hora<b.hora?-1:1}),fe=todos.filter(function(p){return p.tipo==='feed'}),st=todos.filter(function(p){return p.tipo==='story'});
+var bx=el('div','diaag'+(fe.length?'':' vazio')),h=el('h4','',nomeDia(d)+(d===hoje?' · hoje':''));
+if(!fe.length){sf.push(nomeDia(d));h.appendChild(el('span','aviso','Falta feed'))}
+if(!st.length){ss.push(nomeDia(d));h.appendChild(el('span','aviso','Faltam stories'))}
+if(fe.some(function(p,i){return i&&fe[i-1].hora===p.hora})){dup.push(nomeDia(d));h.appendChild(el('span','aviso','Dois posts no mesmo horário'))}
+bx.appendChild(h);todos.forEach(function(p){var l=linha(p,true);if(p.st==='PUBLISHED')l.children[1].appendChild(el('small','','no ar'));bx.appendChild(l)});A.appendChild(bx)}
+var R=$('resumo');R.textContent='';[ag.filter(function(p){return p.tipo==='feed'}).length+' posts de feed e '+ag.filter(function(p){return p.tipo==='story'}).length+' stories na fila','Sem feed: '+(sf.join(', ')||'nenhum dia'),'Sem stories: '+(ss.join(', ')||'nenhum dia')].concat(dup.length?['Horário repetido: '+dup.join(', ')]:[]).forEach(function(x){R.appendChild(el('span','',x))});
+var de=$('dem');de.textContent='';(D.demandas||[]).slice().sort(function(a,b){return (a.st==='Em ajuste'?0:1)-(b.st==='Em ajuste'?0:1)||b.n-a.n}).forEach(function(i){var x=P.demandas[i.n]||[i.t.replace(/^TMK · /,''),''],l=el('div','diaag'),h=el('h4','',x[0]);h.appendChild(el('span','tag '+(i.st==='Em ajuste'?'t-al':i.st==='Aprovado'?'t-ag':'t-ap'),i.st));l.appendChild(h);if(x[1])l.appendChild(el('div','',x[1]));if(i.prazo)l.appendChild(el('small','','Prazo: '+nomeDia(i.prazo)));de.appendChild(l)});
+if(!de.children.length)de.appendChild(el('p','','Nenhuma demanda aberta agora.'));
+}
+function recebe(d,velho){if(!d||!d.agenda)throw new Error('vazio');D=d;var g=brt(d.gerado);$('quando').textContent=(velho?'Sem conexão com a agenda. Mostrando o último retrato: ':'Agenda atualizada em ')+g.slice(8,10)+'/'+g.slice(5,7)+' às '+hora(g.slice(11,16));pinta()}
+$('atualizar').onclick=function(){var b=this;b.disabled=true;b.textContent='Atualizando';J(W+'/victoria/atualizar',{method:'POST'}).then(function(d){recebe(d);if(d.espera)$('quando').textContent+='. Já foi atualizada há pouco, tente de novo em 10 minutos'}).catch(function(){$('quando').textContent='Não consegui atualizar agora. A agenda abaixo é a última que carregou.'}).then(function(){b.disabled=false;b.textContent='Atualizar agora'})};
+document.querySelectorAll('#chk li').forEach(function(li){li.tabIndex=0;li.setAttribute('role','checkbox');var f=function(){var k='chk:'+li.dataset.k;grava(k,C[k]?null:li.textContent)};li.onclick=f;li.onkeydown=function(e){if(e.key===' '||e.key==='Enter'){e.preventDefault();f()}}});
+J('pecas.json?v='+Date.now()).then(function(p){P=p}).catch(function(){}).then(function(){
+J(W+'/s/victoria').then(function(c){C=c;pinta()}).catch(function(){});
+J(W+'/victoria').then(function(d){recebe(d)}).catch(function(){return J('ultimo.json').then(function(d){recebe(d,true)})}).catch(function(){$('quando').textContent='A agenda não carregou. Recarregue a página em alguns minutos.'})});
+})();
 </script>
 </body>
 </html>
